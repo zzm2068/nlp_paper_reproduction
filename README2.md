@@ -1,0 +1,14 @@
+- data/ ：数据目录
+- README.txt ：数据说明文件，可能包含数据集的描述、来源、格式等信息。
+- model/ ：模型相关代码目录
+- __init__.py ：Python包的初始化文件。
+- data_helpers.py ：数据处理辅助函数，可能包含数据加载、预处理、批处理等功能。
+- eval.py ：模型评估脚本，用于在测试集上评估模型性能。
+- metrics.py ：评估指标定义文件，可能包含准确率、召回率、F1分数等。
+- model_U2U_IMN.py ：U2U-IMN模型的核心实现，包含模型架构、层定义等。
+- train.py ：模型训练脚本，用于训练U2U-IMN模型。
+- scripts/ ：脚本目录
+- compute_recall.py ：计算召回率的脚本，可能用于离线评估或特定场景的召回率计算。
+- ubuntu_test.sh ：在Ubuntu环境下运行测试的shell脚本。
+- ubuntu_train.sh ：在Ubuntu环境下运行训练的shell脚本。
+- README.md ：项目说明文件，通常包含项目的介绍、安装、使用方法、示例等。
